@@ -45,3 +45,19 @@
     0 81px 32px 0 #00000008,
     0 127px 35px 0 #00000000;
 }
+
+.form__message {
+  position: absolute;
+  bottom: px-to-rem(-28);
+  left: 0;
+  @include font-style(bodySmall);
+  white-space: nowrap;
+
+  &--success {
+    color: get-color($text-colors, gray);
+  }
+
+  &--error {
+    color: #ff4d4d;
+  }
+}
